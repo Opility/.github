@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Opility AI">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#071426"/><stop offset=".55" stop-color="#0b1e3a"/><stop offset="1" stop-color="#1b1040"/></linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#22d3ee" stop-opacity=".55"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1280" height="320" fill="url(#bg)"/>
+  <circle cx="1040" cy="160" r="190" fill="url(#glow)"/>
+  <g fill="none" stroke="url(#acc)" stroke-width="1.6" opacity=".85">
+    <ellipse cx="1040" cy="160" rx="210" ry="72"><animateTransform attributeName="transform" type="rotate" from="-18 1040 160" to="342 1040 160" dur="60s" repeatCount="indefinite"/></ellipse>
+    <ellipse cx="1040" cy="160" rx="150" ry="150" stroke-dasharray="3 9" opacity=".5"><animateTransform attributeName="transform" type="rotate" from="0 1040 160" to="-360 1040 160" dur="90s" repeatCount="indefinite"/></ellipse>
+    <ellipse cx="1040" cy="160" rx="90" ry="34"><animateTransform attributeName="transform" type="rotate" from="24 1040 160" to="384 1040 160" dur="45s" repeatCount="indefinite"/></ellipse>
+  </g>
+  <circle cx="1040" cy="160" r="26" fill="url(#acc)"><animate attributeName="r" values="24;28;24" dur="4s" repeatCount="indefinite"/></circle>
+  <circle cx="830" cy="160" r="7" fill="#22d3ee"><animate attributeName="opacity" values="1;.3;1" dur="3s" repeatCount="indefinite"/></circle>
+  <circle cx="1190" cy="90" r="5" fill="#a78bfa"><animate attributeName="opacity" values=".3;1;.3" dur="5s" repeatCount="indefinite"/></circle>
+  <g fill="#cbd5e1" opacity=".5"><circle cx="90" cy="50" r="2"/><circle cx="300" cy="280" r="2"/><circle cx="560" cy="60" r="2"/><circle cx="700" cy="260" r="2"/><circle cx="180" cy="140" r="1.6"/></g>
+  <text x="80" y="138" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="64" font-weight="700" fill="#f8fafc">Opility</text>
+  <rect x="84" y="162" width="120" height="5" rx="2.5" fill="url(#acc)"/>
+  <text x="80" y="212" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="27" fill="#cbd5e1">Less busy work, more possibility</text>
+  <text x="80" y="262" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" letter-spacing="3" fill="#7dd3fc">OPILITY.COM</text>
+</svg>
