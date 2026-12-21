@@ -8,9 +8,9 @@
 
 - 🌐 **[opility.com](https://opility.com)** — services across the four divisions: AI, Dev, QA, Studio
 - 🤖 **[opility-catalog-ai](https://github.com/Opility/opility-catalog-ai)** — multilingual e-commerce listing agent
-- 🧪 **[opility-qa](https://github.com/Opility/opility-qa)** — Playwright + Postman test suites
+- 🧪 **Opility QA** — Playwright + Postman test suites *(private repo)*
 - 👤 **[Naveen Sharma](https://naveensharma.net)** — founder; AI Automation & Integration Engineer
 
-## What we build with
+## What Opility builds with
 
 Zapier · Make · n8n · HubSpot · REST APIs · Webhooks · MCP · AI agents · Next.js · Cloudflare · Supabase
